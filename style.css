@@ -224,15 +224,64 @@ nav {
     width: 150px;
 }
 
-#grid4-h2 { text-align: center;  left: 300px;
+#grid4-h2 {
+    text-align: center;
+    left: 300px;
     font-size: 35px;
     top: 300px;
-    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif; }
-#grid4-p {   position: relative;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#grid4-p {
+    position: relative;
     left: 540px;
     top: -20px;
-    width: 400px; text-align: center; line-height: 30px;  }
-  .grid-container4 { display: grid; grid-template-columns: 1fr 1fr 1fr 1fr;  }
+    width: 400px;
+    text-align: center;
+    line-height: 30px;
+}
 
-  .grid-box { background-color: white; border-radius: 10px; box-shadow: black; }
-  footer { background-color: #74C69D; height: 100px;}
+.grid-container4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+}
+
+.grid-box {
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: black;
+    position: relative;
+    left: 100px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+#button6 {
+    background-color: black;
+    color: white;
+    position: relative;
+    left: 700px;
+    top: 50px;
+    height: 30px;
+    width: 150px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #74C69D;
+    width: 1800px;
+    height: 100px;
+    margin-top: 100px;
+}
+
+#icons {
+    position: relative;
+    left: 200px;
+    top: 45px;
+}
+
+#pfooter {
+    position: relative;
+    left: 1200px;
+    color: white;
+}
