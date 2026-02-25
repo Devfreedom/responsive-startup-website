@@ -1,0 +1,136 @@
+html,
+body {
+    margin: 0;
+    overflow-x: hidden;
+}
+
+.div-1 {
+    background-color: rgba(57, 105, 57, 0.718);
+    height: 100px;
+}
+
+nav {
+    display: flex;
+    width: 1900px;
+    height: 100px;
+}
+
+#start-logo {
+    position: relative;
+    margin-top: 10px;
+    width: 150px;
+    left: 200px;
+}
+
+.nav-text {
+    display: flex;
+    text-decoration: none;
+    color: white;
+    justify-content: flex-end;
+    align-items: center;
+    align-content: flex-end;
+    position: relative;
+    left: 800px;
+    padding-left: 50px;
+    font-size: 17px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.head-text1-2 {
+    font-size: 18px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    color: #74C69D;
+    position: relative;
+    left: 20px;
+    top: 30px;
+}
+
+.head-text2-2 {
+    letter-spacing: 3px;
+    text-align: center;
+    color: black;
+    position: relative;
+    left: 25px;
+    font-size: 36px;
+    line-height: 30px;
+    top: 10px;
+}
+
+.head-text3-2 {
+    font-family: sans-serif;
+    text-align: center;
+    color: black;
+    position: relative;
+    left: 30px;
+    font-size: 17px;
+    top: 2px;
+    line-height: 30px;
+}
+
+.grid-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 100px;
+}
+
+.formlabel {
+    position: relative;
+    left: 270px;
+    bottom: 10px;
+
+}
+
+.forminput {
+    position: relative;
+    left: 270px;
+    background-color: rgba(132, 126, 126, 0.253);
+    width: 400px;
+    height: 30px;
+    border-radius: 5px;
+    font-size: 14px;
+    bottom: 20px;
+    margin-top: 17px;
+}
+
+#textarea {
+    position: relative;
+    background-color: rgba(132, 126, 126, 0.253);
+    left: 270px;
+    width: 400px;
+    border-radius: 5px;
+    height: 50px; 
+}
+.map { width: 600px; height: 300px; }
+
+  .button  { position: relative;
+    left: 270px;
+    background-color: black;
+    width: 400px;
+    height: px;
+    border-radius: 5px;
+    font-size: 14px;
+    bottom: 60px;
+     color: white;
+     font-size: 18px;
+}  
+
+
+
+footer {
+    background-color: #74C69D;
+    width: 1800px;
+    height: 100px;
+}
+
+#icons {
+    position: relative;
+    left: 200px;
+    top: 45px;
+}
+
+#pfooter {
+    position: relative;
+    left: 1200px;
+    color: white;
+}
